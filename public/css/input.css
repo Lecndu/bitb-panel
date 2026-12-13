@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "tailwindcss-animated";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+}
